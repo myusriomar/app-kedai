@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kedai Runcit Apps</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.png">
+
+  <meta name="theme-color" content="#2ecc71"/>
+
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    h2 { color: #2ecc71; }
+    .item { margin: 5px 0; }
+    button {
+      margin-top: 10px;
+      padding: 10px;
+      background: #2ecc71;
+      border: none;
+      color: white;
+      width: 100%;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>🛒 Kedai Runcit</h2>
+
+<h3>Senarai Barang</h3>
+
+<div class="item"><input type="checkbox" value="Beras 5kg"> Beras 5kg</div>
+<div class="item"><input type="checkbox" value="Gula 1kg"> Gula 1kg</div>
+<div class="item"><input type="checkbox" value="Minyak 1L"> Minyak 1L</div>
+<div class="item"><input type="checkbox" value="Telur 30 biji"> Telur 30 biji</div>
+
+<h3>Maklumat</h3>
+<input type="text" id="nama" placeholder="Nama" style="width:100%; padding:8px;"><br><br>
+<input type="text" id="telefon" placeholder="No Telefon" style="width:100%; padding:8px;"><br><br>
+
+<button onclick="hantarOrder()">Hantar Order</button>
+
+<script src="script.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
